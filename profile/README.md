@@ -10,4 +10,10 @@
   <a href="https://mangia.love">Mangia</a>
 </p>
 
+<p align="center">
+  Open source:
+  <a href="https://github.com/Pipedream-Ventures/hush">Hush</a> ·
+  <a href="https://github.com/sethmills21/SONIC">SONIC</a>
+</p>
+
 <p align="center">Apps by <a href="https://github.com/sethmills21">Seth Miller</a>. Made in Columbus, Ohio.</p>
